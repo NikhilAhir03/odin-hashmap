@@ -1,0 +1,11 @@
+{
+  "name": "odin-hashmap",
+  "version": "1.0.0",
+  "description": "A hash map (and hash set) built from scratch in JavaScript",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "license": "ISC"
+}
